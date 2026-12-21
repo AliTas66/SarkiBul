@@ -1,0 +1,20 @@
+body { background: #121212; color: #eee; font: 14px system-ui, sans-serif; margin: 0; padding: 14px; }
+body.popup { width: 320px; }
+body.options { max-width: 620px; margin: 0 auto; }
+h1 { font-size: 18px; }
+li { margin-bottom: 8px; line-height: 1.5; }
+a { color: #1ed760; text-decoration: none; }
+code { user-select: all; background: #222; padding: 3px 6px; border-radius: 4px; }
+button { background: #1db954; color: #000; border: 0; border-radius: 20px; padding: 8px 16px; font-weight: 600; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.popup #identify { width: 100%; padding: 12px; }
+input, select { background: #222; color: #eee; border: 1px solid #444; border-radius: 6px; padding: 7px; min-width: 280px; }
+.muted { color: #999; font-size: 12px; }
+#history { list-style: none; padding: 0; }
+#history li { display: flex; gap: 8px; align-items: center; }
+#history li div { flex: 1; min-width: 0; }
+#history button { padding: 5px 12px; }
+#history .del { background: none; color: #999; padding: 4px 6px; font-weight: 400; }
+#history .del:hover { color: #fff; }
+.update { background: #1db954; color: #000; padding: 6px 8px; border-radius: 6px; font-size: 12px; }
+#history img { width: 40px; height: 40px; border-radius: 4px; background: #222; }

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ŞarkıBul → Spotify",
+  "version": "1.2",
+  "description": "Sekmede çalan şarkıyı Shazam ile tanır; istediğini Spotify'da 1 listesine eklersin.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAprRF59FmxgCIpLGiDeVQ8sdPZODoEAkHLHcTMeols6VFbcZi9KPmbMPjGqWeEOIGu5AiOFZHp2mvGN8q1vgD7a9xBhiOMdz8rgYvK61r/fde8Vs7vErW3erH0ypAkixmdO5PKHZh8NAPe1NZT954JTbCpW1AZ6LqV4tBlIUjDQdfWu2EQIot1umim5DBJ/9fngDCszoGXhUXN2R7GLb3/uHYND39jCornGSHzXBa8qf0TQcdZ/rhKuWr/gl5Dm4lf26y8XmT3wirSerwaDOgl7hubxH0/OeXiumm+UWwBOrFbxeWbSYmLKO8B0ebMwViIkFyK4F53zM1wz6oCB6AwQIDAQAB",
+  "permissions": ["tabCapture", "offscreen", "activeTab", "storage", "identity", "notifications", "alarms"],
+  "host_permissions": [
+    "https://amp.shazam.com/*",
+    "https://accounts.spotify.com/*",
+    "https://api.spotify.com/*",
+    "https://raw.githubusercontent.com/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_icon": "icon.png" },
+  "icons": { "128": "icon.png" },
+  "options_page": "options.html",
+  "commands": {
+    "tani": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Sekmedeki şarkıyı tanı"
+    }
+  }
+}

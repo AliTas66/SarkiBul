@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>ŞarkıBul ayarları</title>
+<link rel="stylesheet" href="style.css">
+<body class="options">
+  <h1>Spotify bağlantısı</h1>
+  <p class="muted">Bir kere yapılır. Spotify, uygulama sahibinin Premium üyeliği olmasını istiyor.</p>
+  <ol>
+    <li><a href="https://developer.spotify.com/dashboard" target="_blank">developer.spotify.com/dashboard</a> adresinde <b>Create app</b>'e bas.</li>
+    <li>Ad ve açıklama yaz. <b>Redirect URI</b> kutusuna şunu aynen ekle:<br><code id="redirect"></code></li>
+    <li><b>Web API</b> kutusunu işaretleyip kaydet.</li>
+    <li>Uygulamanın <b>Client ID</b> değerini aşağıya yapıştır. (Client secret gerekmez.)</li>
+  </ol>
+  <p><input id="clientId" placeholder="Client ID" spellcheck="false"> <button id="connect">Bağlan</button></p>
+  <p id="state"></p>
+
+  <p class="muted">Tanınan şarkılar, "Ekle" düğmesine basınca <b>1</b> adlı listene eklenir.</p>
+  <script type="module" src="options.js"></script>
+</body>
